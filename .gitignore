@@ -1,0 +1,80 @@
+datasets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# py
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.pkl
+*.h5
+*.hdf5
+*.pt
+*.onnx
+*.safetensors
+
+# env
+.env
+.env.*
+secrets.json
+*.pem
+id_rsa*
+*.key
+
+# windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+ConsoleHost_history.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*~
+
+# log
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.sqlite3
+*.db
+
+# large files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.parquet
+*.feather
+
+# frontend
+node_modules/
+.next/
+out/
