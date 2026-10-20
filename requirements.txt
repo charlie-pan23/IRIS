@@ -1,0 +1,55 @@
+# IRIS requirements.txt
+# Python 3.12
+# Install the appropriate PyTorch CPU/CUDA build first.
+
+# --------------------------------------------------
+# Deep learning and DGDR training
+# --------------------------------------------------
+torch==2.12.1
+torchvision==0.27.1
+backpack-for-pytorch==1.7.1
+efficientnet-pytorch==0.7.1
+
+# --------------------------------------------------
+# Numerical computing and evaluation
+# NumPy 1.x limits compatibility changes in legacy code.
+# --------------------------------------------------
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+scikit-learn==1.5.2
+tqdm==4.66.4
+
+# --------------------------------------------------
+# Image processing and vascular measurements
+# --------------------------------------------------
+Pillow==10.3.0
+opencv-python-headless==4.10.0.84
+scikit-image==0.24.0
+matplotlib==3.9.0
+
+# --------------------------------------------------
+# AutoMorph data utilities
+# --------------------------------------------------
+h5py==3.11.0
+pyarrow==19.0.1
+fsspec==2025.3.0
+
+# --------------------------------------------------
+# Configuration and experiment logging
+# --------------------------------------------------
+yacs==0.1.8
+PyYAML==6.0.2
+tensorboard==2.17.1
+
+# --------------------------------------------------
+# DeepSeek API and structured results
+# --------------------------------------------------
+httpx==0.28.1
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# --------------------------------------------------
+# Demonstration interface
+# --------------------------------------------------
+streamlit==1.39.0
