@@ -1,0 +1,51 @@
+{
+  "experiment": "env_test",
+  "note": "env_test: server device and pipeline check; not a performance benchmark. Random initialization avoids weight downloads.",
+  "seed": 42,
+  "data": {
+    "manifest": "datasets/FundusDG_ready/manifest.json",
+    "sampling": "random",
+    "split": {"train": 0.7, "val": 0.2, "test": 0.1},
+    "verify_images": true,
+    "datasets": {
+      "APTOS": {"fraction": 0.01, "role": "source"},
+      "DEEPDR": {"fraction": 0.01, "role": "source"},
+      "FGADR": {"fraction": 0.01, "role": "source"},
+      "MESSIDOR": {"fraction": 0.01, "role": "source"},
+      "RLDR": {"fraction": 0.01, "role": "source"},
+      "DDR": {"fraction": 0.005, "role": "source"},
+      "IDRID": {"fraction": 0.1, "role": "ood_test"}
+    }
+  },
+  "model": {
+    "algorithm": "GDRNet",
+    "backbone": "resnet50",
+    "initialization": "random"
+  },
+  "training": {
+    "epochs": 5,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "device": "cuda",
+    "num_workers": 0,
+    "validation_interval": 1,
+    "log_every_steps": 1,
+    "monitor_interval_seconds": 5.0,
+    "deterministic": true
+  },
+  "preprocessing": {
+    "input_stage": "prepared_fundus",
+    "resize": 256,
+    "crop": 224,
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "gdrnet": {
+    "beta": 0.5,
+    "temperature": 0.1,
+    "scaling_factor": 4.0,
+    "augmentation_probability": 0.5
+  }
+}
