@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-19",
+  "scope": "Official sample inference and program behavior, not model accuracy evaluation",
+  "environment": {
+    "python": "3.12.15",
+    "torch": "2.12.1+cu130",
+    "torchvision": "0.27.1+cu130",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "batch_size": 1,
+    "workers": 0
+  },
+  "checkpoint_files_loaded": 50,
+  "regression_tests_passed": 52,
+  "exit_and_resume_verified": true,
+  "calibrated": false,
+  "ground_truth_supplied": false,
+  "images": [
+    {
+      "name": "1.png",
+      "sha256": "40067c91425478a2181571b0c7a40e61aa811264dafb1ca9cea58e21b23f4968"
+    },
+    {
+      "name": "100.png",
+      "sha256": "06c9b85ac99b993a70ca14c493088f9167277f2ccd2486714bbf42e2da7a30d6"
+    },
+    {
+      "name": "11.png",
+      "sha256": "d38295838b055e34dec789f3474892c3c5ad7d5744ad801605d73aeacb32e443"
+    }
+  ],
+  "stages": {
+    "preprocess": {
+      "status": "ok",
+      "counts": {
+        "input_images": 3,
+        "processed_images": 3,
+        "missing_images": 0,
+        "extra_output_images": 0,
+        "missing_crop_records": 0,
+        "extra_crop_records": 0,
+        "crop_rows": 3,
+        "duplicate_crop_rows": 0,
+        "duplicate_input_ids": 0
+      },
+      "warnings": [
+        "Physical widths/calibres are uncalibrated: this run was not declared calibrated, regardless of the supplied numeric resolution. Upstream scale-dependent numbers are for pipeline review and must not be interpreted as verified micrometres."
+      ]
+    },
+    "quality": {
+      "status": "ok",
+      "counts": {
+        "preprocessed_images": 3,
+        "quality_rows": 3,
+        "accepted_images": 2,
+        "rejected_images": 1,
+        "unclassified_images": 0,
+        "extra_quality_records": 0,
+        "missing_dispositions": 0,
+        "extra_dispositions": 0,
+        "unknown_quality_classes": 0,
+        "duplicate_rows": 0,
+        "overlapping_dispositions": 0
+      },
+      "warnings": [
+        "Quality probabilities describe model predictions. No expert quality labels were supplied, so classification accuracy is not measured.",
+        "Unchanged upstream screening: Good is accepted; Usable is accepted only when softmax_bad < 0.25; all other predictions are rejected. The upstream standard-deviation gate is commented out and is not applied."
+      ]
+    },
+    "vessels": {
+      "status": "ok",
+      "counts": {
+        "eligible_images": 2,
+        "output_images": 2,
+        "missing_images": 0,
+        "extra_output_images": 0,
+        "empty_masks": 0,
+        "unavailable_fractal_dimensions": 0
+      },
+      "warnings": [
+        "Density uses the entire processed array, including its black background; FD follows AutoMorph's partially occupied-box definition. These are predicted measurements, not accuracy scores.",
+        "No reference masks were supplied; Dice and IoU are unavailable."
+      ]
+    },
+    "artery_vein": {
+      "status": "ok",
+      "counts": {
+        "eligible_images": 2,
+        "output_images": 2,
+        "missing_images": 0,
+        "extra_output_images": 0,
+        "empty_masks": 0
+      },
+      "warnings": [
+        "No task-specific expert reference masks were supplied; this is visual/output review, not segmentation accuracy evaluation."
+      ]
+    },
+    "disc_cup": {
+      "status": "warning",
+      "counts": {
+        "eligible_images": 2,
+        "output_images": 2,
+        "missing_images": 0,
+        "extra_output_images": 0,
+        "empty_masks": 1,
+        "measurement_rows": 2,
+        "invalid_measurement_rows": 1,
+        "images_without_measurements": 0
+      },
+      "warnings": [
+        "At least one mask is empty. A completed prediction call is not evidence of a successful anatomical segmentation.",
+        "No task-specific expert reference masks were supplied; this is visual/output review, not segmentation accuracy evaluation.",
+        "Physical widths/calibres are uncalibrated: this run was not declared calibrated, regardless of the supplied numeric resolution. Upstream scale-dependent numbers are for pipeline review and must not be interpreted as verified micrometres.",
+        "Some disc/cup predictions did not pass the original localization checks. Upstream -1 values are retained in raw measurements and recorded as unavailable for review; downstream regional measurements may be unavailable."
+      ]
+    },
+    "features": {
+      "status": "warning",
+      "counts": {
+        "eligible_images": 2,
+        "feature_tables": 2,
+        "measurement_rows": 2,
+        "unique_measured_images": 2,
+        "images_without_measurements": 0,
+        "missing_or_nonfinite_numeric_cells": 54
+      },
+      "warnings": [
+        "Physical widths/calibres are uncalibrated: this run was not declared calibrated, regardless of the supplied numeric resolution. Upstream scale-dependent numbers are for pipeline review and must not be interpreted as verified micrometres.",
+        "Missing values represent unavailable measurements, not normal anatomy. Features are image-derived measurements; no disease-risk predictor is evaluated here."
+      ]
+    }
+  },
+  "quality": [
+    {
+      "image": "1.png",
+      "predicted_class": "reject",
+      "accepted": false,
+      "softmax_good": 0.22237714,
+      "softmax_usable": 0.38852844,
+      "softmax_bad": 0.3890944,
+      "good_sd": 0.22371678,
+      "usable_sd": 0.13223597,
+      "bad_sd": 0.20429578
+    },
+    {
+      "image": "100.png",
+      "predicted_class": "usable",
+      "accepted": true,
+      "softmax_good": 0.40110433,
+      "softmax_usable": 0.43908536,
+      "softmax_bad": 0.15981033,
+      "good_sd": 0.25126117,
+      "usable_sd": 0.16991907,
+      "bad_sd": 0.16639817
+    },
+    {
+      "image": "11.png",
+      "predicted_class": "good",
+      "accepted": true,
+      "softmax_good": 0.9180069,
+      "softmax_usable": 0.07072734,
+      "softmax_bad": 0.011265788,
+      "good_sd": 0.11920051,
+      "usable_sd": 0.09240473,
+      "bad_sd": 0.027708597
+    }
+  ],
+  "vessels": [
+    {
+      "image": "100.png",
+      "width": 912,
+      "height": 912,
+      "vessel_pixels": 49006,
+      "density_whole_array": 0.05891957140658664,
+      "fractal_dimension": 1.4443980564390906,
+      "empty_mask": false,
+      "skeleton_pixels": 9770,
+      "status": "output present"
+    },
+    {
+      "image": "11.png",
+      "width": 912,
+      "height": 912,
+      "vessel_pixels": 44166,
+      "density_whole_array": 0.05310047322253001,
+      "fractal_dimension": 1.4665922644251397,
+      "empty_mask": false,
+      "skeleton_pixels": 11282,
+      "status": "output present"
+    }
+  ],
+  "disc_cup": [
+    {
+      "image": "100.png",
+      "disc_class_pixels": 3382,
+      "cup_class_pixels": 440,
+      "empty_mask": false,
+      "status": "output present",
+      "localization_status": "valid",
+      "CDR_vertical": 0.3053435114503817,
+      "CDR_horizontal": 0.3620689655172414
+    },
+    {
+      "image": "11.png",
+      "disc_class_pixels": 0,
+      "cup_class_pixels": 0,
+      "empty_mask": true,
+      "status": "empty mask",
+      "localization_status": "unavailable",
+      "CDR_vertical": null,
+      "CDR_horizontal": null
+    }
+  ]
+}

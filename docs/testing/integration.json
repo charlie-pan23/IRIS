@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-30",
+  "unit_contract_tests_passed": 36,
+  "standalone_payload_has_no_model_temp": true,
+  "cases": [
+    {
+      "case": "core_100",
+      "standalone_run": "20261130T013057.744262Z_IRIS",
+      "status": "COMPLETED",
+      "mode": "core",
+      "elapsed_seconds": 35.2569362000213,
+      "error_code": null,
+      "warning_count": 0,
+      "analysis_names": [
+        "dr",
+        "automorph"
+      ],
+      "core_measurements": {
+        "density_fraction": 0.05891957140658664,
+        "fractal_dimension": 1.4443980564390906,
+        "vessel_pixels": 49006,
+        "size_wh": [
+          912,
+          912
+        ],
+        "measurement_region": "entire processed binary_process array, including black background",
+        "fd_definition": "AutoMorph partially occupied box counting",
+        "units": "dimensionless"
+      }
+    },
+    {
+      "case": "full_11",
+      "standalone_run": "20261130T013228.338752Z_IRIS",
+      "status": "COMPLETED",
+      "mode": "full",
+      "elapsed_seconds": 75.93889390002005,
+      "error_code": null,
+      "warning_count": 3,
+      "analysis_names": [
+        "dr",
+        "automorph"
+      ],
+      "core_measurements": {
+        "density_fraction": 0.05310047322253001,
+        "fractal_dimension": 1.4665922644251397,
+        "vessel_pixels": 44166,
+        "size_wh": [
+          912,
+          912
+        ],
+        "measurement_region": "entire processed binary_process array, including black background",
+        "fd_definition": "AutoMorph partially occupied box counting",
+        "units": "dimensionless"
+      }
+    },
+    {
+      "case": "full_100",
+      "standalone_run": "20261130T013451.632798Z_IRIS",
+      "status": "COMPLETED",
+      "mode": "full",
+      "elapsed_seconds": 92.93169949998264,
+      "error_code": null,
+      "warning_count": 1,
+      "analysis_names": [
+        "dr",
+        "automorph"
+      ],
+      "core_measurements": {
+        "density_fraction": 0.05891957140658664,
+        "fractal_dimension": 1.4443980564390906,
+        "vessel_pixels": 49006,
+        "size_wh": [
+          912,
+          912
+        ],
+        "measurement_region": "entire processed binary_process array, including black background",
+        "fd_definition": "AutoMorph partially occupied box counting",
+        "units": "dimensionless"
+      }
+    },
+    {
+      "case": "cuda_unavailable",
+      "standalone_run": "20261130T013607.669503Z_IRIS",
+      "status": "ERROR",
+      "mode": "core",
+      "elapsed_seconds": 2.9786018999875523,
+      "error_code": "CUDA_UNAVAILABLE",
+      "warning_count": 0,
+      "analysis_names": [],
+      "core_measurements": null
+    },
+    {
+      "case": "quality_rejected",
+      "standalone_run": "20261130T013624.853143Z_IRIS",
+      "status": "ERROR",
+      "mode": "core",
+      "elapsed_seconds": 18.081958000024315,
+      "error_code": "QUALITY_REJECTED",
+      "warning_count": 0,
+      "analysis_names": [],
+      "core_measurements": null
+    }
+  ],
+  "retinal_output_comparisons": [
+    {
+      "image": "100.png",
+      "masks_pixel_identical": {
+        "binary_vessel/binary_process": true,
+        "artery_vein/resized": true,
+        "optic_disc_cup/resized": true
+      },
+      "same_missing_pattern": true,
+      "max_finite_table_difference": 0.0
+    },
+    {
+      "image": "11.png",
+      "masks_pixel_identical": {
+        "binary_vessel/binary_process": true,
+        "artery_vein/resized": true,
+        "optic_disc_cup/resized": true
+      },
+      "same_missing_pattern": true,
+      "max_finite_table_difference": 0.0
+    }
+  ],
+  "retfound_feature_max_abs_difference": 0.0,
+  "dr_migration": {
+    "scope": "same-image implementation consistency; not classification performance",
+    "cases": [
+      {
+        "image_id": "APTOS_000425",
+        "true_label": 0,
+        "expected_grade": 4,
+        "actual_grade": 4,
+        "max_score_difference": 1.6093254089355469e-06,
+        "run": "D:\\AgentNotes\\Fundus\\tmp\\iris_app_20261130\\output\\20261130T013722.185822Z_DR_Migration",
+        "passed": true
+      },
+      {
+        "image_id": "APTOS_100353",
+        "true_label": 1,
+        "expected_grade": 2,
+        "actual_grade": 2,
+        "max_score_difference": 3.5762786865234375e-07,
+        "run": "D:\\AgentNotes\\Fundus\\tmp\\iris_app_20261130\\output\\20261130T013727.967724Z_DR_Migration",
+        "passed": true
+      },
+      {
+        "image_id": "APTOS_200708",
+        "true_label": 2,
+        "expected_grade": 2,
+        "actual_grade": 2,
+        "max_score_difference": 4.76837158203125e-07,
+        "run": "D:\\AgentNotes\\Fundus\\tmp\\iris_app_20261130\\output\\20261130T013730.982683Z_DR_Migration",
+        "passed": true
+      },
+      {
+        "image_id": "APTOS_300109",
+        "true_label": 3,
+        "expected_grade": 2,
+        "actual_grade": 2,
+        "max_score_difference": 1.043081283569336e-06,
+        "run": "D:\\AgentNotes\\Fundus\\tmp\\iris_app_20261130\\output\\20261130T013733.839211Z_DR_Migration",
+        "passed": true
+      },
+      {
+        "image_id": "APTOS_400122",
+        "true_label": 4,
+        "expected_grade": 4,
+        "actual_grade": 4,
+        "max_score_difference": 9.5367431640625e-07,
+        "run": "D:\\AgentNotes\\Fundus\\tmp\\iris_app_20261130\\output\\20261130T013736.691196Z_DR_Migration",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "scope": "runtime integration and implementation consistency, not a new clinical accuracy evaluation",
+  "installed_validation": {
+    "contract_tests_passed": 36,
+    "runs": [
+      {
+        "run": "20261130T014506.277018Z_IRIS",
+        "mode": "core",
+        "status": "COMPLETED",
+        "elapsed_seconds": 31.372760499973083,
+        "result_file": "output/20261130T014506.277018Z_IRIS/result.json",
+        "core_measurements": {
+          "density_fraction": 0.05891957140658664,
+          "fractal_dimension": 1.4443980564390906,
+          "vessel_pixels": 49006,
+          "size_wh": [
+            912,
+            912
+          ],
+          "measurement_region": "entire processed binary_process array, including black background",
+          "fd_definition": "AutoMorph partially occupied box counting",
+          "units": "dimensionless"
+        }
+      },
+      {
+        "run": "20261130T014538.590098Z_IRIS",
+        "mode": "full",
+        "status": "COMPLETED",
+        "elapsed_seconds": 65.57853570001316,
+        "result_file": "output/20261130T014538.590098Z_IRIS/result.json",
+        "core_measurements": {
+          "density_fraction": 0.05310047322253001,
+          "fractal_dimension": 1.4665922644251397,
+          "vessel_pixels": 44166,
+          "size_wh": [
+            912,
+            912
+          ],
+          "measurement_region": "entire processed binary_process array, including black background",
+          "fd_definition": "AutoMorph partially occupied box counting",
+          "units": "dimensionless"
+        }
+      }
+    ],
+    "backup": "output/20261130T014456.673526Z_IRIS_InstallBackup"
+  }
+}

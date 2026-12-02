@@ -1,0 +1,2 @@
+# Reuse the existing IRIS environment; install the matching PyTorch CUDA build first.
+-r ../../requirements.txt

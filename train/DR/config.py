@@ -6,8 +6,8 @@ import copy
 import json
 import math
 from pathlib import Path
+from iris_paths import PROJECT_ROOT, project_path as _iris_project_path
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG = PROJECT_ROOT / "train" / "DR" / "train.json"
 PARTITIONS = ("train", "val", "test", "ood_test", "unused")
 MODES = ("sequential", "reverse", "random")
@@ -15,6 +15,8 @@ MODES = ("sequential", "reverse", "random")
 
 def project_path(value: str | Path, root: Path = PROJECT_ROOT) -> Path:
     """Resolve a path against the project root, never the working directory."""
+    if root == PROJECT_ROOT:
+        return _iris_project_path(value)
     path = Path(value).expanduser()
     return (path if path.is_absolute() else root / path).resolve()
 
@@ -112,7 +114,7 @@ def validate_config(raw: dict) -> dict:
             raise ValueError(f"gdrnet.{key} must be positive.")
     _ratio(method["beta"], "gdrnet.beta")
     _ratio(method["augmentation_probability"], "gdrnet.augmentation_probability")
-    cfg["records_dir"] = "train/DR/records"
+    cfg["records_dir"] = "output"
     return cfg
 
 

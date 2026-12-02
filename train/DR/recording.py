@@ -18,10 +18,10 @@ import subprocess
 import sys
 import threading
 import time
-import uuid
 
 from .config import PROJECT_ROOT
 from .data import file_hash
+from iris_paths import create_run_dir
 
 
 def utc_now() -> str:
@@ -72,10 +72,8 @@ class RunRecord:
 
     def __init__(self, cfg: dict, kind: str = "training", root: Path = PROJECT_ROOT,
                  parent: str | None = None):
-        name = "".join(c if c.isalnum() or c in "_-" else "_" for c in cfg["experiment"])[:60]
-        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
-        self.path = root / "train" / "DR" / "records" / f"{stamp}_{name}_{uuid.uuid4().hex[:6]}"
-        self.path.mkdir(parents=True, exist_ok=False)
+        model_name = cfg.get("model", {}).get("algorithm", "GDRNet")
+        self.path = create_run_dir(model_name, root / "output")
         self.state = {"id": self.path.name, "kind": kind, "experiment": cfg["experiment"],
                       "note": cfg.get("note", ""), "started_at": utc_now(), "status": "initializing",
                       "project_root": str(root), "parent_checkpoint": parent,
@@ -102,7 +100,7 @@ class RunRecord:
         source = root / "train" / "DR"
         hashes = {}
         paths = [path for path in source.rglob("*") if path.is_file()
-                 and path.suffix in (".py", ".json", ".md")
+                 and path.suffix in (".py", ".json")
                  and not any(part in ("records", "__pycache__") for part in path.relative_to(source).parts)]
         for path in paths:
             relative = path.relative_to(root)
@@ -110,7 +108,7 @@ class RunRecord:
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(path, target)
             hashes[relative.as_posix()] = file_hash(path)
-        for relative in ("requirements.txt", "train/__init__.py"):
+        for relative in ("requirements.txt", "iris_paths.py", "train/__init__.py"):
             path = root / relative
             if path.is_file():
                 target = self.path / "code_snapshot" / relative

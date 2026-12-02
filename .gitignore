@@ -1,4 +1,6 @@
 datasets/
+/output/
+*.pth
 
 # IDE
 .idea/

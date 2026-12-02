@@ -1,0 +1,5 @@
+# Use the existing iris PyTorch CUDA installation; do not reinstall PyTorch.
+timm==0.9.16
+numpy==1.26.4
+Pillow==10.3.0
+# torchvision must match the installed PyTorch build.

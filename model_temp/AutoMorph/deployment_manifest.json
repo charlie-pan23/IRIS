@@ -1,0 +1,168 @@
+{
+  "target": "D:\\ProgramProject_Hub\\IRIS\\model_temp\\AutoMorph",
+  "created": "2026-11-19",
+  "policy": "fixed IRIS root, centralized Mx_name weights, output/timestamp_model",
+  "shared_files": [
+    {
+      "path": "../../iris_paths.py",
+      "sha256": "5067888bcce920b8e2600cc55fb9ee4c819cacd30002ef523b25cb604cc90a40"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "96eea629706f233ede159e92bb8ce943205c7cdf2f44e37f40ee91df94b4136f",
+      "bytes": 32
+    },
+    {
+      "path": "automorph_cli.py",
+      "sha256": "e3cddbed6c918848b11de1324dd924b38717a6d92ce9c07b85507ecfaf0b667a",
+      "bytes": 173
+    },
+    {
+      "path": "README.md",
+      "sha256": "8918abcdc6fb0facf6746a10af13d37112f4fffe44aec99130a2f585e21ff5b6",
+      "bytes": 8762
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1e158b46ce13625400e4f9d5b111b5b63abc88becc0a2f8152094e3b7d59a191",
+      "bytes": 112
+    },
+    {
+      "path": "UPSTREAM.md",
+      "sha256": "eeea39a5e15ff8c32d51aa07dce23df049c4708069ce085e95720d2c9ebeac41",
+      "bytes": 4085
+    },
+    {
+      "path": "VERIFICATION.md",
+      "sha256": "dab7daf193331eaee1b9635a369bbf7e582b14c192c57e48007a8649bb7bd4b2",
+      "bytes": 3402
+    },
+    {
+      "path": "automorph_lab/__init__.py",
+      "sha256": "2c964ed59f0fa0886369cd14e180b38e572c5527d97f96569a48ab8c49b9b6f6",
+      "bytes": 100
+    },
+    {
+      "path": "automorph_lab/cli.py",
+      "sha256": "6de0fbc65aed570746c2ed5e77631c4408e29b39330fe8663e0a98771e3f6875",
+      "bytes": 6954
+    },
+    {
+      "path": "automorph_lab/pipeline.py",
+      "sha256": "a5b60db02c6f1bd14257449208b650c2efcaddb3b1a371131066c02c2a15f9a4",
+      "bytes": 26664
+    },
+    {
+      "path": "automorph_lab/project.py",
+      "sha256": "8de850901eb6941feaeea091c1156865774c7842d92742b23b071717d8579159",
+      "bytes": 424
+    },
+    {
+      "path": "automorph_lab/reports.py",
+      "sha256": "88a45efb2ad026a4acd5895aa4b7231940ee0eb8626d1c6eab026631538d6a12",
+      "bytes": 34808
+    },
+    {
+      "path": "automorph_lab/weights.py",
+      "sha256": "455f4bd8f10019e483b8d730f60edcd5ab45e3da2a388b95ec581edc9e3964d7",
+      "bytes": 907
+    },
+    {
+      "path": "automorph_lab/worker_support.py",
+      "sha256": "8618126badb23ad5215b57888a743dfefc6630e3f2ddf53d5bbfbbb6f16612b8",
+      "bytes": 11181
+    },
+    {
+      "path": "automorph_lab/worker.py",
+      "sha256": "e1d01168e9709523c012f2dd0b4d6a2a2dd5eb4ae4f0c90251fb0093e0e7a3aa",
+      "bytes": 11529
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "b448e8d27c59e5017f6621ef108c1bd9bdb8f17a074506b94d87a258b4ea4843",
+      "bytes": 67
+    },
+    {
+      "path": "tests/project_fixture.py",
+      "sha256": "8c5c5459ff50f49da384a5ff2171527a9e790e854a225531d350c6d8894d2af0",
+      "bytes": 485
+    },
+    {
+      "path": "tests/README.md",
+      "sha256": "20cc2bfcd026c76152e820e63bdc0bf0ff4e0242f7663c1577f02fe3b86a74f3",
+      "bytes": 1859
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "bfbff323b14a18d5dff373ceaa85dbf32bab82bd5ef3b4e39279ca9f7ff123ac",
+      "bytes": 5433
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "sha256": "43e335bd20aee66775433666a862375e4e6114e766e516ea7a1b4778d5ee61c0",
+      "bytes": 16345
+    },
+    {
+      "path": "tests/test_project_paths.py",
+      "sha256": "9c33be69f6f6455ac972358fa29ad5f6f1139034788e631ed985d01463573bec",
+      "bytes": 10620
+    },
+    {
+      "path": "tests/test_provenance.py",
+      "sha256": "1ff16430487ff772e9428c5ae8a6689072d8610fe96ce18a4b4c74c97094ad16",
+      "bytes": 3525
+    },
+    {
+      "path": "tests/test_report_edges.py",
+      "sha256": "937d54e3c35d2e55d0e11e982b31629ea9b5ea25b76a223a6bd6ec62a2e58048",
+      "bytes": 5132
+    },
+    {
+      "path": "tests/test_reports_contract.py",
+      "sha256": "889e07a1aab745bde19806c2c467d22247e24b62053dcd3783902508bf27317a",
+      "bytes": 10775
+    },
+    {
+      "path": "verification/artery_vein.png",
+      "sha256": "f3d33270a0c548c85272a83347fdffbcc1304736e00a2ab708f8ed8fda627a22",
+      "bytes": 266354
+    },
+    {
+      "path": "verification/disc_cup.png",
+      "sha256": "3505f1a2d3df225ed99fb1af341b1216aeb501786051bf1caae5e9bd1ebfb951",
+      "bytes": 233584
+    },
+    {
+      "path": "verification/Disc_Features.csv",
+      "sha256": "adb60972a972ae02c8204a1b2a6a10fea6899e0622682f82c8d31769e439c26c",
+      "bytes": 1823
+    },
+    {
+      "path": "verification/Macular_Features.csv",
+      "sha256": "42a7b7b4411d917935731acf34464895bd97d30099d1f3bd8edddb1c25a96b69",
+      "bytes": 3560
+    },
+    {
+      "path": "verification/preprocess.png",
+      "sha256": "0b1e20fcaf36918ca7b0881d5b60c5a7ff9a22481b0970f5506c94abac927651",
+      "bytes": 536342
+    },
+    {
+      "path": "verification/quality.png",
+      "sha256": "9d28521acf8e70b30612d72584e87c57f73b5a8832cfbfd1616220b6842cf3b2",
+      "bytes": 344652
+    },
+    {
+      "path": "verification/sample_summary.json",
+      "sha256": "3ae233ca2f44492eb4caf0b20b4aebed4e840efc10f2a4329412f50172d2cfcf",
+      "bytes": 7387
+    },
+    {
+      "path": "verification/vessels.png",
+      "sha256": "74e5d476be49c92bab5d60d983120c202150e4bb44d562feb9475a41333aae6a",
+      "bytes": 264014
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "version": 1,
+  "policy": "one-time static compatibility changes; no runtime source copying",
+  "files": [
+    {
+      "path": "AutoMorph/M0_Preprocess/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M0_Preprocess/EyeQ_process_main.py",
+      "original_sha256": "096ab420213e36d5f3dcb669e9af930cdd03e9ac7802a31ce88e0edc72b8990e",
+      "sha256": "096ab420213e36d5f3dcb669e9af930cdd03e9ac7802a31ce88e0edc72b8990e",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M0_Preprocess/fundus_prep.py",
+      "original_sha256": "1ae5124a734ba661c07942aee757ab4f87b7aaa6c51ef9a3be0e279798f47c4f",
+      "sha256": "1ae5124a734ba661c07942aee757ab4f87b7aaa6c51ef9a3be0e279798f47c4f",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M1_Retinal_Image_quality_EyePACS/dataset.py",
+      "original_sha256": "c7982020db77236e572d2af3abaefcdb5fd5c1fa2798c682e01f5de8de59267a",
+      "sha256": "c7982020db77236e572d2af3abaefcdb5fd5c1fa2798c682e01f5de8de59267a",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M1_Retinal_Image_quality_EyePACS/merge_quality_assessment.py",
+      "original_sha256": "e5eaa77449d5267ee4844cf60fc17cd85fd5267073820fc6b10d23ed55624ea0",
+      "sha256": "e5eaa77449d5267ee4844cf60fc17cd85fd5267073820fc6b10d23ed55624ea0",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M1_Retinal_Image_quality_EyePACS/model.py",
+      "original_sha256": "6ebb49b7ab422168f3fc8b01beca7b36e3c9f67223dddc103aa5eefc69d8da5c",
+      "sha256": "2cfefe258b927289390693fbd915e6fa2ca29f90bc3210d9f6fc4d9cfacf5e02",
+      "changes": [
+        "offline_efficientnet_init",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "e9ae98d91e82148387823c25aadbcf392fb2279418ebfac8012053441a1271cb"
+    },
+    {
+      "path": "AutoMorph/M1_Retinal_Image_quality_EyePACS/test_outside.py",
+      "original_sha256": "08e0e49673b97e680bb101d79666cf089a69e96704bbfb450646b4d23d1747e6",
+      "sha256": "1628cdc104d104e86f894ac260f793c75ccda09e0b49c6f4580fb5fd1842b790",
+      "changes": [
+        "centralized_weights",
+        "explicit_cuda_device",
+        "explicit_legacy_checkpoint_load",
+        "windows_single_image_loader",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "2a9b96ade3d51b05568481257ae3f9a763d1e7faffaa296018b76db7aa7b87f5"
+    },
+    {
+      "path": "AutoMorph/M1_Retinal_Image_quality_EyePACS/test_outside.sh",
+      "original_sha256": "a53c8a1829649f49512af0f10fa57c4c006d377484f9b66d45132a894e25b6a8",
+      "sha256": "a53c8a1829649f49512af0f10fa57c4c006d377484f9b66d45132a894e25b6a8",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/FD_cal.py",
+      "original_sha256": "5ed0abcd8483907558b35a450e729703e0e3cd28f748950d339d6ec4ea11d264",
+      "sha256": "5ed0abcd8483907558b35a450e729703e0e3cd28f748950d339d6ec4ea11d264",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/scripts/dataset.py",
+      "original_sha256": "827cb9ee363e0bfba610bc583dfe65528e86363fd9eb88f3dcc59c40620ccf97",
+      "sha256": "827cb9ee363e0bfba610bc583dfe65528e86363fd9eb88f3dcc59c40620ccf97",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/scripts/model.py",
+      "original_sha256": "5b12975b82491696aee2b9796196d457a8397f01353f87214f5242db28aba357",
+      "sha256": "5b12975b82491696aee2b9796196d457a8397f01353f87214f5242db28aba357",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/scripts/utils.py",
+      "original_sha256": "eb924b973e1150fb21efcc96c4a9a83e95c20f8b4be383d7eb1928b32afa7a82",
+      "sha256": "eb924b973e1150fb21efcc96c4a9a83e95c20f8b4be383d7eb1928b32afa7a82",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/test_outside.py",
+      "original_sha256": "2ec06cae2a623407cce2751081542cf5850669e62d5f39a759ccb5697f3203b1",
+      "sha256": "39be7d235991a5dde081f88571189dce3b661daf97e26ab11645b456503c1157",
+      "changes": [
+        "centralized_weights",
+        "explicit_cuda_device",
+        "explicit_legacy_checkpoint_load",
+        "windows_single_image_loader",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "d84db83c86e9830e30e255159a1f909d49ef83a3b8ac3e96906784cf19799652"
+    },
+    {
+      "path": "AutoMorph/M2_Artery_vein/test_outside.sh",
+      "original_sha256": "88b5888eba9788bea11958180c61ec4477b5c6c6a8317b543f569c42c7db5b81",
+      "sha256": "88b5888eba9788bea11958180c61ec4477b5c6c6a8317b543f569c42c7db5b81",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/28/config.cfg",
+      "original_sha256": "bb437f55b159dfc90c68917c39602e63313ed5df98509f0e992c8a05ef8a0d12",
+      "sha256": "bb437f55b159dfc90c68917c39602e63313ed5df98509f0e992c8a05ef8a0d12",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/30/config.cfg",
+      "original_sha256": "a6a01259957d66b8d50c2bf087bb6edc5615772af47d0b95ba21ba19bc4fcb57",
+      "sha256": "a6a01259957d66b8d50c2bf087bb6edc5615772af47d0b95ba21ba19bc4fcb57",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/32/config.cfg",
+      "original_sha256": "2b9e7bd315d6ef58b66299d7af2e43e41cd0873a12f8fe8bd34aac9b253b8631",
+      "sha256": "2b9e7bd315d6ef58b66299d7af2e43e41cd0873a12f8fe8bd34aac9b253b8631",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/34/config.cfg",
+      "original_sha256": "5b0d4f53535d05c8db261871a78b6913a93da14f82b3035476d3f5697d38cd04",
+      "sha256": "5b0d4f53535d05c8db261871a78b6913a93da14f82b3035476d3f5697d38cd04",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/36/config.cfg",
+      "original_sha256": "d246605a8fb13f78db3d789b8d4a2dc95c50b14e67d69d6e3b0645dc59d4dbc4",
+      "sha256": "d246605a8fb13f78db3d789b8d4a2dc95c50b14e67d69d6e3b0645dc59d4dbc4",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/38/config.cfg",
+      "original_sha256": "7959a9eaf8ad50ac283279c24de8a3356621ff934babe14b581097d2799f5a2d",
+      "sha256": "7959a9eaf8ad50ac283279c24de8a3356621ff934babe14b581097d2799f5a2d",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/40/config.cfg",
+      "original_sha256": "eea9d0e85bb3b11ec312bcdf0805a645208e83a4889a86e92d8f8272b9c370bf",
+      "sha256": "eea9d0e85bb3b11ec312bcdf0805a645208e83a4889a86e92d8f8272b9c370bf",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/experiments/wnet_All_three_1024_disc_cup/42/config.cfg",
+      "original_sha256": "7e6fe9aa9b6fb9ca98b6d629d21f6fd81e0ec8f9c875016aa87531caaeb5dad5",
+      "sha256": "7e6fe9aa9b6fb9ca98b6d629d21f6fd81e0ec8f9c875016aa87531caaeb5dad5",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/generate_av_results.py",
+      "original_sha256": "8fe62ca5774db6d8cc29ab9616ee7c0b206efdbc2b9205828b622bb0f569b6a0",
+      "sha256": "1528d808876dca2b3a9d21485b4d0ed4c5575967e042b29b15ba764e2da4152a",
+      "changes": [
+        "centralized_weights",
+        "explicit_cuda_device",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "86de6e747a610f9ed6104c9a87f6175fd2ff04bd7f03a7f8f1a5c23c67bf296e"
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/models/get_model.py",
+      "original_sha256": "9753773e4cecd87e197a8f9fe3e9f69e2f4bf5bfa4dac9a10a7973d746bb993b",
+      "sha256": "9753773e4cecd87e197a8f9fe3e9f69e2f4bf5bfa4dac9a10a7973d746bb993b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/models/res_unet_adrian.py",
+      "original_sha256": "ba86fcc3dc47ef2c76ecb8b8d263b57f731a72f37cb4cf1bfa214b7837b1a622",
+      "sha256": "ba86fcc3dc47ef2c76ecb8b8d263b57f731a72f37cb4cf1bfa214b7837b1a622",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/test_outside.sh",
+      "original_sha256": "b86e3fd904ad550f6c7026726f578a47f5b950a25e7a5941712d090bb523951e",
+      "sha256": "b86e3fd904ad550f6c7026726f578a47f5b950a25e7a5941712d090bb523951e",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/evaluation.py",
+      "original_sha256": "d3d37b37f82cb77f5e620e5283b6f72ebe235a7804d8fd7d10b9f74404b21fce",
+      "sha256": "d3d37b37f82cb77f5e620e5283b6f72ebe235a7804d8fd7d10b9f74404b21fce",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/get_loaders.py",
+      "original_sha256": "c6d540eae311eac5b1db5e82e79f300c6a2c3dbca74d5933fcf8805960ec33a9",
+      "sha256": "267bc1d246cd01b73cb953cad95f611258dc613c2f65a8899dc8e5f257a2eb48",
+      "changes": [
+        "windows_single_image_loader",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "c1573cd7fbfc17e2d4b1245fa95b8e2b0403d6f9f2498a517fcc1db9fc9173b3"
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/get_loaders_backup.py",
+      "original_sha256": "9c86359f66b837d53dc0971d71dda19fea07d638ea3361450d342d6bff085970",
+      "sha256": "54407643ec98840ff2a283309e32a5aeef5350db8f6519d03a10830cebb76213",
+      "changes": [
+        "windows_single_image_loader",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "20421aeec6972e02a4bcb62e18b6ed2ab95d7d102c2f70d58aea7e0f6d4187e2"
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/model_saving_loading.py",
+      "original_sha256": "f2fa460a34fe33fd2a194fdaadbab9e9f210d326c0713377660a5caec5f64f13",
+      "sha256": "efe90b96529304f7386dee4b429f314b423d49d12f28bd7ea66823f03823947a",
+      "changes": [
+        "explicit_legacy_checkpoint_load",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "974786d54ab46658acd3a8c37d06d884502e08fff69c2ea0e96f9e1d2c746fd5"
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/paired_transforms_tv04.py",
+      "original_sha256": "e1714462dd192dbcac67f1dfc10c7f1f0e2dfeb84a2fac2e5ad18cbebbe6cf6f",
+      "sha256": "c6f11626a6483e57edf126e6026101f2c46190a4c59939f4d1e4f790c7c75336",
+      "changes": [
+        "python312_version_metadata",
+        "public_pillow_check",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "39d344e4a08465eaa5cca31fd76397b733207c5d73ea90a54d628a6019bf171c"
+    },
+    {
+      "path": "AutoMorph/M2_lwnet_disc_cup/utils/reproducibility.py",
+      "original_sha256": "84ad69dbd76c3ed2089308616a59605867dc22cd3680f94245e25eeea440ba9d",
+      "sha256": "84ad69dbd76c3ed2089308616a59605867dc22cd3680f94245e25eeea440ba9d",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/dataset.py",
+      "original_sha256": "1b601524f30e279b053a636b50af7aea9a433ab22691da134303b9703e61f2da",
+      "sha256": "1b601524f30e279b053a636b50af7aea9a433ab22691da134303b9703e61f2da",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/FD_cal.py",
+      "original_sha256": "5ed0abcd8483907558b35a450e729703e0e3cd28f748950d339d6ec4ea11d264",
+      "sha256": "5ed0abcd8483907558b35a450e729703e0e3cd28f748950d339d6ec4ea11d264",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/model.py",
+      "original_sha256": "a279a5349d8016cc02ff6b9ebfe4c0ba476b147b2e3ac886cc8b6dfbe7c5ccbd",
+      "sha256": "a279a5349d8016cc02ff6b9ebfe4c0ba476b147b2e3ac886cc8b6dfbe7c5ccbd",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/test_outside.sh",
+      "original_sha256": "715e654d2d42d33fc6828700e14e03f48e5b26399ecadc82e2e46180a5562eb3",
+      "sha256": "715e654d2d42d33fc6828700e14e03f48e5b26399ecadc82e2e46180a5562eb3",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/test_outside_integrated.py",
+      "original_sha256": "e497f18c1c459ca2a6d9c10ded48016e583a5351437937ba2f603c8f30dde7b7",
+      "sha256": "326d23defafdeac4024a4e14070b94bd103d6ad6598308700e7b65d5248933b8",
+      "changes": [
+        "centralized_weights",
+        "explicit_cuda_device",
+        "explicit_legacy_checkpoint_load",
+        "windows_single_image_loader",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "160464d02753e3135dbc5a361a51e9de7dfdacf052b03432e6c8c0e2f0565da6"
+    },
+    {
+      "path": "AutoMorph/M2_Vessel_seg/utils.py",
+      "original_sha256": "f23af91b7099d6d185afa00c7697d976623ef02fbb9d45d88e61316d7b48d0c9",
+      "sha256": "f23af91b7099d6d185afa00c7697d976623ef02fbb9d45d88e61316d7b48d0c9",
+      "changes": []
+    },
+    {
+      "path": "docs/licenses/retipy-GPL-3.0.md",
+      "original_sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "changes": [],
+      "original_path": "AutoMorph/M3_feature_whole_pic/LICENSE.md"
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/create_datasets_disc_centred.py",
+      "original_sha256": "537f95c3a27c5b846fa94c85e6ecb5248acb91b57b37e00743ffd5a68b5b99fe",
+      "sha256": "585828bdd64dd7c1f36f88cdcdc6f1cd37603a28f74e4ba8d887d63ca4de50a7",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "04e93d8ab2a839ca75e56d0ad05f42679651326eae60ab7e22d26ab679dea417"
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/create_datasets_macular_centred.py",
+      "original_sha256": "5ce3fe919254c5761c82245a682e7274007a554e6dd35f886341023329a4fb1a",
+      "sha256": "ce6714299aac2b9aec47ea7dc880ba5c973a53fe2d564faff75ac7c05134cb41",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "0bc255fe10a8302e00c4e0656ff13bd37f2b2e8af9162953d8cae03f40b7b870"
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/function_/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/function_/fractal_dimension.py",
+      "original_sha256": "043d396585df1aaa6835f7a22bff759245dadac4a43d350e8028f653ed836435",
+      "sha256": "043d396585df1aaa6835f7a22bff759245dadac4a43d350e8028f653ed836435",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/function_/smoothing.py",
+      "original_sha256": "679a2677b174e1be07a0b7cc3dad6de4b99e25f17c9c03d472112a95bad88598",
+      "sha256": "679a2677b174e1be07a0b7cc3dad6de4b99e25f17c9c03d472112a95bad88598",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/function_/thinning.py",
+      "original_sha256": "dddc039b820776675705af153cd3e6d413fba182ce8531a932c463fb3868733b",
+      "sha256": "dddc039b820776675705af153cd3e6d413fba182ce8531a932c463fb3868733b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/resources/retipy.config",
+      "original_sha256": "e4158442944fed3fc350ee2bf13d6e726714e865541ed0955a2474383098fdbf",
+      "sha256": "cd16d1af08f4b3a129093ea2e0b065a85c37f74589f349146a6e5a96bf40f9b9",
+      "changes": [
+        "project_local_resource_examples"
+      ]
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/configuration.py",
+      "original_sha256": "6943c750497ec7daef7791dcab9cda509e3df5eb53252d35466624fe3a184330",
+      "sha256": "6943c750497ec7daef7791dcab9cda509e3df5eb53252d35466624fe3a184330",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/landmarks.py",
+      "original_sha256": "7b4f638487fc475a972b66a3ba1d74465f445a00ba6c490a3a10d3b56a9dcbcd",
+      "sha256": "7b4f638487fc475a972b66a3ba1d74465f445a00ba6c490a3a10d3b56a9dcbcd",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/math.py",
+      "original_sha256": "48ca2019e106bb849e58e1e8e99c6f660d015e1eb424cc36e3689f3e789ab99b",
+      "sha256": "48ca2019e106bb849e58e1e8e99c6f660d015e1eb424cc36e3689f3e789ab99b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/retina.py",
+      "original_sha256": "d62aed321cc05750ba75aff68015c17f19ec6b20dc6537f5034149c89f9b8497",
+      "sha256": "d62aed321cc05750ba75aff68015c17f19ec6b20dc6537f5034149c89f9b8497",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/retina_grayscale.py",
+      "original_sha256": "508bfb92f41f2fcac67e1f313105a73c6b84d9f596b31b9679b2bd7a34858fe0",
+      "sha256": "508bfb92f41f2fcac67e1f313105a73c6b84d9f596b31b9679b2bd7a34858fe0",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/tortuosity.py",
+      "original_sha256": "e7f942572bb1b922d80d23fd4cbce0b39e7edc1ec31b9f03374d43d509d4223f",
+      "sha256": "e7f942572bb1b922d80d23fd4cbce0b39e7edc1ec31b9f03374d43d509d4223f",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/tortuosity_measures.py",
+      "original_sha256": "95fdf6a23af6e15b1ecbbab7be41be950a102aa074526087586deecfd5db5729",
+      "sha256": "95fdf6a23af6e15b1ecbbab7be41be950a102aa074526087586deecfd5db5729",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/retipy/vessel_classification.py",
+      "original_sha256": "5851b1755ea71e0ee4700b3818de204d852e3481342c00c90d9d1542f6111151",
+      "sha256": "3ae69ca886df81a0d50616951b6a5b304c0591c70907cf24a4f2b8e6b40b6ade",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "1860886d9e29c3544656a601f36e4c0fb57da3227f9ac5fb98ce42b64b59f723"
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/roi_tortuosity.py",
+      "original_sha256": "bbe480caca1b9add15071a985f40b24349bf8b444edad159bf0ec43ba76e997b",
+      "sha256": "bbe480caca1b9add15071a985f40b24349bf8b444edad159bf0ec43ba76e997b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_whole_pic/retipy/setup.py",
+      "original_sha256": "5d696cb68a024d682564206db2b0301af376e5089a1429f50ce17526238e5e73",
+      "sha256": "5d696cb68a024d682564206db2b0301af376e5089a1429f50ce17526238e5e73",
+      "changes": []
+    },
+    {
+      "path": "docs/licenses/retipy-GPL-3.0.md",
+      "original_sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "changes": [],
+      "original_path": "AutoMorph/M3_feature_zone/LICENSE.md"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/create_datasets.py",
+      "original_sha256": "2e67af31f7c1c1d9ef740504fbaf80a55e5724d27677433229f4aad008996fa2",
+      "sha256": "4e906e5f0964b4b6174397d386b2d34136f7daa68d7bc31d285da0eeb4b0e46d",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "763a944db506bf5022591f38d8fe2a62be24d219ccd3e40cb764bed0e5fa5da1"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/create_datasets_disc_centred_B.py",
+      "original_sha256": "2fd6ecad4a56d5940962fca6d7e4117fd3e7206580cd891fbf89c59ca5d3feba",
+      "sha256": "868e5de237ac3f07136306424769e450513bf6c6c8dfeea268f7a4859b9a8068",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "70961d3abd42058a0c5a545e60729e0dc39975d171e88fae2e340b7daf39ce18"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/create_datasets_disc_centred_C.py",
+      "original_sha256": "5b332453bcb10061d1ba104df37852c5ab4d3f1557c593bf240043c8a176189e",
+      "sha256": "934849a45c5f8ec95bc505ec3b00eb28df4bbabac418e493c5c8cc3717c63c79",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "5111a90ed43a32f577124217a4c4da00c6dc1cbadedda5c011e0297b6e207835"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/create_datasets_macular_centred_B.py",
+      "original_sha256": "a471982807b86ccba0e342dd662caceaaf520866b48ef6fe539a179fec27bd94",
+      "sha256": "49609c8cdabcedf2d4c860d0116f4cefd2c6eb4f24a3ef338ca7f8dd25e4c111",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "cdfe6623cd789050d561e2abd75b548625e0309c642d44975d79513cc21be926"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/create_datasets_macular_centred_C.py",
+      "original_sha256": "8d18735147f3ffc0648dc4e55f3e5db7839e74573ec180fd3d907e460dbec05d",
+      "sha256": "f3e3a44e42e63338b88379a706452fe947852b8a91a00dd4f71f669955086e5e",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "c61d0c93b056278ec54b438044e55511f30536e80d3a53978a2e717a67af1c5f"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/function_/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/function_/fractal_dimension.py",
+      "original_sha256": "043d396585df1aaa6835f7a22bff759245dadac4a43d350e8028f653ed836435",
+      "sha256": "043d396585df1aaa6835f7a22bff759245dadac4a43d350e8028f653ed836435",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/function_/smoothing.py",
+      "original_sha256": "679a2677b174e1be07a0b7cc3dad6de4b99e25f17c9c03d472112a95bad88598",
+      "sha256": "679a2677b174e1be07a0b7cc3dad6de4b99e25f17c9c03d472112a95bad88598",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/function_/thinning.py",
+      "original_sha256": "dddc039b820776675705af153cd3e6d413fba182ce8531a932c463fb3868733b",
+      "sha256": "dddc039b820776675705af153cd3e6d413fba182ce8531a932c463fb3868733b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/resources/retipy.config",
+      "original_sha256": "e4158442944fed3fc350ee2bf13d6e726714e865541ed0955a2474383098fdbf",
+      "sha256": "cd16d1af08f4b3a129093ea2e0b065a85c37f74589f349146a6e5a96bf40f9b9",
+      "changes": [
+        "project_local_resource_examples"
+      ]
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/configuration.py",
+      "original_sha256": "6943c750497ec7daef7791dcab9cda509e3df5eb53252d35466624fe3a184330",
+      "sha256": "6943c750497ec7daef7791dcab9cda509e3df5eb53252d35466624fe3a184330",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/landmarks.py",
+      "original_sha256": "7b4f638487fc475a972b66a3ba1d74465f445a00ba6c490a3a10d3b56a9dcbcd",
+      "sha256": "7b4f638487fc475a972b66a3ba1d74465f445a00ba6c490a3a10d3b56a9dcbcd",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/math.py",
+      "original_sha256": "48ca2019e106bb849e58e1e8e99c6f660d015e1eb424cc36e3689f3e789ab99b",
+      "sha256": "48ca2019e106bb849e58e1e8e99c6f660d015e1eb424cc36e3689f3e789ab99b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/retina.py",
+      "original_sha256": "d62aed321cc05750ba75aff68015c17f19ec6b20dc6537f5034149c89f9b8497",
+      "sha256": "d62aed321cc05750ba75aff68015c17f19ec6b20dc6537f5034149c89f9b8497",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/retina_grayscale.py",
+      "original_sha256": "508bfb92f41f2fcac67e1f313105a73c6b84d9f596b31b9679b2bd7a34858fe0",
+      "sha256": "508bfb92f41f2fcac67e1f313105a73c6b84d9f596b31b9679b2bd7a34858fe0",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/tortuosity.py",
+      "original_sha256": "e7f942572bb1b922d80d23fd4cbce0b39e7edc1ec31b9f03374d43d509d4223f",
+      "sha256": "e7f942572bb1b922d80d23fd4cbce0b39e7edc1ec31b9f03374d43d509d4223f",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/tortuosity_measures.py",
+      "original_sha256": "4ab0c6374487f61052f9cf50bbe13c54d44e655f22b9b186e3fc42359432f03e",
+      "sha256": "4ab0c6374487f61052f9cf50bbe13c54d44e655f22b9b186e3fc42359432f03e",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/retipy/vessel_classification.py",
+      "original_sha256": "5851b1755ea71e0ee4700b3818de204d852e3481342c00c90d9d1542f6111151",
+      "sha256": "3ae69ca886df81a0d50616951b6a5b304c0591c70907cf24a4f2b8e6b40b6ade",
+      "changes": [
+        "windows_glob_separators",
+        "documentation_pointer_relocation"
+      ],
+      "pre_documentation_sha256": "1860886d9e29c3544656a601f36e4c0fb57da3227f9ac5fb98ce42b64b59f723"
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/roi_tortuosity.py",
+      "original_sha256": "bbe480caca1b9add15071a985f40b24349bf8b444edad159bf0ec43ba76e997b",
+      "sha256": "bbe480caca1b9add15071a985f40b24349bf8b444edad159bf0ec43ba76e997b",
+      "changes": []
+    },
+    {
+      "path": "AutoMorph/M3_feature_zone/retipy/setup.py",
+      "original_sha256": "5d696cb68a024d682564206db2b0301af376e5089a1429f50ce17526238e5e73",
+      "sha256": "5d696cb68a024d682564206db2b0301af376e5089a1429f50ce17526238e5e73",
+      "changes": []
+    }
+  ]
+}

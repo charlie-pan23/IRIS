@@ -1,0 +1,7 @@
+{
+  "0": {"grade": 0, "name": "No DR"},
+  "1": {"grade": 1, "name": "Mild NPDR"},
+  "2": {"grade": 2, "name": "Moderate NPDR"},
+  "3": {"grade": 3, "name": "Severe NPDR"},
+  "4": {"grade": 4, "name": "PDR"}
+}
